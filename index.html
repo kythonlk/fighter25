@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Flight Shooter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="row">
+      <div class="stat"><b>Score</b> <span id="score">0</span> · <b>x</b><span id="combo">1.0</span></div>
+      <div class="stat"><b>HP</b> <span id="hp">100</span> · <b>Shield</b> <span id="shield">0</span></div>
+      <div class="stat"><b>Weapon</b> <span id="weapon">Single</span></div>
+      <div class="stat" id="status">Ready</div>
+    </div>
+    <div class="help">
+      <div><b>Move</b>: WASD / Arrow keys • <b>Shoot</b>: Space / Click • <b>Pause</b>: P • <b>Restart</b>: R</div>
+      <div class="mobile">On mobile: drag left to move, tap right to shoot</div>
+    </div>
+  </div>
+
+  <div id="overlay" class="hidden">
+    <div class="panel">
+      <h1>Flight Shooter</h1>
+      <p id="desc">Mouse to aim, gamepad supported.</p>
+      <p id="final">Score: 0</p>
+      <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-bottom:10px;">
+        <button id="btn-survival">Survival</button>
+        <button id="btn-dogfight">Dogfight</button>
+      </div>
+      <button id="btn-restart">Resume</button>
+      <div style="margin-top:8px; color:#8aa3c7; font-size:12px;">Press Q to switch Minigun/Missile</div>
+    </div>
+  </div>
+
+  <script src="./main.js"></script>
+</body>
+</html>
+
+
